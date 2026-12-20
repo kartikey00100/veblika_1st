@@ -15,7 +15,8 @@ Explore solutions for:
 
 Veblika brings essential business tools together to help teams simplify operations and manage their workflows more efficiently.
 
-**Explore Veblika:** https://veblika.com/
+
+**Explore Veblika:** [Veblika](https://veblika.com/)
 
 **About Veblika:** https://veblika.com/about
 
